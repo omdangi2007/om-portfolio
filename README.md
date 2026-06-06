@@ -52,6 +52,6 @@ npm run build
 
 B.Tech Artificial Intelligence & Machine Learning Student
 
-LinkedIn: Add your LinkedIn profile URL here
+LinkedIn: https://www.linkedin.com/in/omdangi250107/
 
 Portfolio: https://omdangi2007.github.io/om-portfolio/
