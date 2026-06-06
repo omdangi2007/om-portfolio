@@ -54,4 +54,4 @@ B.Tech Artificial Intelligence & Machine Learning Student
 
 LinkedIn: Add your LinkedIn profile URL here
 
-Portfolio: Add deployed portfolio URL here after deployment
+Portfolio: https://omdangi2007.github.io/om-portfolio/
