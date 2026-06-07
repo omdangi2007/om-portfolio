@@ -50,7 +50,7 @@ npm run build
 
 **Om Vasudeo Dangi**
 
-B.Tech Artificial Intelligence & Machine Learning Student
+B.Tech Artificial Intelligence & Machine Learning Student at Vishwakarma University 
 
 LinkedIn: https://www.linkedin.com/in/omdangi250107/
 
