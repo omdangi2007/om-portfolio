@@ -1,6 +1,6 @@
 # OM Portfolio
 
-A modern, responsive portfolio website built with React, TypeScript, and Vite to showcase my skills, projects, education, and experience as an aspiring AI/ML Engineer.
+portfolio website built with React, TypeScript, and Vite to showcase my skills, projects, education, and experience as an AI/ML Engineer.
 
 ## Features
 
